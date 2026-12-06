@@ -33,13 +33,22 @@ IT student and freelance iOS, Android and web developer who ships end-to-end pro
 <img src="https://skillicons.dev/icons?i=ts,js,py,java,php,c,html,css&perline=8" alt="Languages" />
 
 **Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,vue,svelte,astro,tailwind,bootstrap" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,svelte,astro,tailwind,bootstrap&perline=8" alt="Frontend" />
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=swift,kotlin,flutter,androidstudio,firebase&perline=8" alt="Mobile" />
 
 **Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Backend and data" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb,redis&perline=8" alt="Backend and data" />
 
-**Tools & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,postman,ubuntu" alt="Tools and cloud" />
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch&perline=8" alt="AI and machine learning" />
+
+**DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,nginx,linux,vercel&perline=8" alt="DevOps and cloud" /><img src="assets/render.svg" alt="Render" width="48" height="48" hspace="5" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,ubuntu&perline=8" alt="Tools" />
 
 </div>
 
